@@ -108,7 +108,7 @@ var secretFixture = []client.Object{
 				{
 					Name:     "https",
 					Port:     443,
-					Hostname: ptr.To[gatewayv1.Hostname]("*.cilium.io"),
+					Hostname: new(gatewayv1.Hostname("*.cilium.io")),
 					Protocol: "HTTPS",
 					TLS: &gatewayv1.ListenerTLSConfig{
 						CertificateRefs: []gatewayv1.SecretObjectReference{
@@ -149,7 +149,7 @@ var secretFixture = []client.Object{
 				{
 					Name:     "https",
 					Port:     443,
-					Hostname: ptr.To[gatewayv1.Hostname]("*.acme.io"),
+					Hostname: new(gatewayv1.Hostname("*.acme.io")),
 					Protocol: "HTTPS",
 					TLS: &gatewayv1.ListenerTLSConfig{
 						CertificateRefs: []gatewayv1.SecretObjectReference{
@@ -179,7 +179,7 @@ var secretFixture = []client.Object{
 				{
 					Name:     "https",
 					Port:     443,
-					Hostname: ptr.To[gatewayv1.Hostname]("*.cilium.io"),
+					Hostname: new(gatewayv1.Hostname("*.cilium.io")),
 					Protocol: "HTTPS",
 					TLS: &gatewayv1.ListenerTLSConfig{
 						CertificateRefs: []gatewayv1.SecretObjectReference{
@@ -478,7 +478,7 @@ var secretFixtureTypeChange = []client.Object{
 				{
 					Name:     "https",
 					Port:     443,
-					Hostname: ptr.To[gatewayv1.Hostname]("*.cilium.io"),
+					Hostname: new(gatewayv1.Hostname("*.cilium.io")),
 					Protocol: "HTTPS",
 					TLS: &gatewayv1.ListenerTLSConfig{
 						CertificateRefs: []gatewayv1.SecretObjectReference{
